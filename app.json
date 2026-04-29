@@ -22,7 +22,6 @@
       },
       "predictiveBackGestureEnabled": false,
       "permissions": [
-        "android.permission.RECORD_AUDIO",
         "android.permission.RECORD_AUDIO"
       ],
       "package": "com.miguelmc78.blinksv2"
@@ -57,6 +56,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4509f688-1c4d-43a4-896d-a74aab21d329"
+      }
     }
   }
 }

@@ -7,6 +7,7 @@ import {
   KeyboardAvoidingView,
   Platform,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Text, View } from '@/components/ui/Themed';
 import { useAuth } from '@/context/AuthContext';
@@ -34,6 +35,7 @@ export default function LoginScreen() {
   }
 
   return (
+    <SafeAreaView style={styles.wrapper}>
     <KeyboardAvoidingView
       style={styles.wrapper}
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
@@ -72,6 +74,7 @@ export default function LoginScreen() {
         </TouchableOpacity>
       </View>
     </KeyboardAvoidingView>
+    </SafeAreaView>
   );
 }
 
